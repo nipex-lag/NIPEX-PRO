@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NIPEX PRO</string>
+    <string name="cd_app_shield">NIPEX PRO</string>
+    <string name="select_apk">Select APK</string>
+    <string name="start_protection">Start Encrypt</string>
+    <string name="export_apk">Export APK</string>
+</resources>
